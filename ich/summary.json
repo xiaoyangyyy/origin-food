@@ -1,0 +1,34 @@
+{
+  "records": 849,
+  "lists": {
+    "Representative List": 716,
+    "Urgent Safeguarding List": 90,
+    "Register of Good Safeguarding Practices": 43
+  },
+  "years": {
+    "2008": 90,
+    "2009": 82,
+    "2010": 47,
+    "2011": 31,
+    "2012": 31,
+    "2013": 30,
+    "2014": 36,
+    "2015": 27,
+    "2016": 39,
+    "2017": 42,
+    "2018": 38,
+    "2019": 40,
+    "2020": 32,
+    "2021": 47,
+    "2022": 47,
+    "2023": 55,
+    "2024": 66,
+    "2025": 69
+  },
+  "scope": {
+    "National": 746,
+    "Multinational": 103
+  },
+  "countries": 157,
+  "source": "https://ich.unesco.org/en/lists"
+}
