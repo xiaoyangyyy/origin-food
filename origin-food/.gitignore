@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+_retry/
+_retry2/
+_retry.py
+_retry2.py
+_probe.py
+_parse_new.py
+_pdfpeek.py
+crawl.log

@@ -1,0 +1,41 @@
+{
+  "source": "eAmbrosia geographical indications register, European Commission",
+  "api": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications",
+  "records": 3765,
+  "by_category": {
+    "cheese": 276,
+    "ham": 50,
+    "spirit": 266,
+    "tea": 32,
+    "wine": 1653,
+    "oil": 125,
+    "dairy": 66,
+    "fruit": 300,
+    "other_food": 100,
+    "nut": 18,
+    "meat": 191,
+    "charcuterie": 176,
+    "honey": 11,
+    "pulse": 36,
+    "vegetable": 133,
+    "bakery": 116,
+    "olive_oil": 34,
+    "rice": 10,
+    "beer": 25,
+    "cider": 19,
+    "fish": 63,
+    "vinegar": 7,
+    "spice": 19,
+    "pasta": 12,
+    "coffee": 11,
+    "salt": 16
+  },
+  "by_extract_status": {
+    "ok": 1259,
+    "no_text": 521,
+    "partial": 465,
+    "unparsed": 821,
+    "no_document": 699
+  },
+  "written": "2026-11-14T10:14:17.665223+00:00"
+}
